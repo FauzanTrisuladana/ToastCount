@@ -8,12 +8,6 @@
     android:orientation="vertical"
     tools:context=".MainActivity">
 
-    <Button
-        android:id="@+id/btn_toast"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="@string/toast" />
-
     <TextView
         android:id="@+id/txt_number"
         android:layout_width="match_parent"
@@ -24,11 +18,25 @@
         android:textSize="256sp" />
 
 
-    <Button
-        android:id="@+id/btn_count"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/count" />
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_count"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/count" />
+
+        <Button
+            android:id="@+id/btn_toast"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/toast" />
+    </LinearLayout>
 
 
 </LinearLayout>
